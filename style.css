@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    overflow: hidden;
+
+    /* dreamy gradient */
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7, #fad0c4);
+}
+
+/* SCREEN CENTER */
+.screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* GLASS CARD */
+.card {
+    background: rgba(255, 255, 255, 0.25);
+    padding: 35px 25px;
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 15px 40px rgba(255, 105, 135, 0.3);
+
+    max-width: 420px;
+    width: 90%;
+
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* HEADINGS */
+h1 {
+    color: #c2185b;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+h2 {
+    color: #d81b60;
+    font-weight: 600;
+}
+
+/* TEXT */
+p {
+    color: #6b5b75;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* 💖 BUTTONS */
+button {
+    padding: 12px 24px;
+    margin: 10px;
+
+    border: none;
+    border-radius: 50px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+
+    box-shadow: 0 8px 20px rgba(255, 118, 136, 0.4);
+
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER MAGIC */
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(255, 118, 136, 0.6);
+}
+
+/* YES BUTTON SPECIAL GLOW */
+#yesBtn {
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+}
+
+/* NO BUTTON LIGHT */
+#noBtn {
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
+
+/* VIDEO */
+video {
+    width: 50%;
+    max-width: 300px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(255, 105, 135, 0.4);
+}
+
+/* SLIDESHOW IMAGE */
+#slideImg {
+    width: 85%;
+    max-width: 350px;
+
+    border-radius: 20px;
+    margin: 20px;
+
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.5);
+
+    transition: 0.5s;
+}
+
+#slideImg:hover {
+    transform: scale(1.05);
+}
+
+/* FADE TEXT (ENDING) */
+.fadeText {
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+}
+
+.fadeText:nth-child(1){animation-delay:0.5s;}
+.fadeText:nth-child(2){animation-delay:1.5s;}
+.fadeText:nth-child(3){animation-delay:2.5s;}
+.fadeText:nth-child(4){animation-delay:3.5s;}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SOFT FLOATING ANIMATION */
+.card {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+button {
+  position: relative;
+  z-index: 9999;
+}
+
+/* HIDDEN */
+.hidden {
+    display: none;
+}

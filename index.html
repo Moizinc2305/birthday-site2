@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+let password = prompt("Enter Password:");
+if(password !== "2004"){
+    document.body.innerHTML = "<h1>Access Denied</h1>";
+}
+</script>
+<!-- INTRO -->
+<div id="intro" class="screen">
+    <h1 id="typing"></h1>
+    <p id="continueText" class="hidden">Tap anywhere 👉</p>
+</div>
+
+<!-- MAIN -->
+<div id="mainScreen" class="screen hidden">
+    <div class="card">
+        <h1>🎉 Happy Birthday Abeeha🎂</h1>
+        <h2>Kya ap muja pasand karti ho or lollipop wala bacha kahti ho?🤗🧐</h2>
+        <button id="yesBtn">YES ❤️</button>
+        <button id="noBtn">NO 😜</button>
+
+        <p id="response" class="hidden"></p>
+    </div>
+</div>
+
+<!-- VIDEO -->
+<div id="videoSection" class="screen hidden">
+    <h1>Happiest Birthday Meri Beti 😅🥰</h1>
+    <h2>Birthday Pr kuch baaty(wishes)💝</h2>
+<video width="300" controls>
+  <source src="video.mp4" type="video/mp4">
+</video>
+    <video id="myVideo" playsinline>
+        <source src="myvideo.mp4" type="video/mp4">
+    </video>
+    <p>if you remeber first time i have saved your number 
+        as meri beti that's why i wishes you as meri beti
+    ho sakta h ma kuch blunder kr dia ho upr video ma q k 
+    ma camera shy hu but  ma chahta tha k ak chota sa surprise
+    do is lia video record ki jo kahna tha kah dia jo samjh 
+    ma aya tpo hope so wish psnd ai hogi apko or agy kuch 
+    memories or pic han hamari jo mera lia khas h hope so 
+    apko b psnd ay gi 😊😉
+    or ak last baat agr koi video ma blunder huwa hoga to usy neglect kr dena😁😅 </p>
+
+    <button id="playBtn">▶️ Play Video</button>
+    <button id="toSlideBtn" class="hidden">Next 👉</button>
+</div>
+
+<!-- SLIDESHOW -->
+<div id="slideshowSection" class="screen hidden">
+    <h2>Memories 📸</h2>
+
+    <img id="slideImg" src="img1.jpeg">
+
+    <div>
+        <button id="prevBtn">⬅️</button>
+        <button id="nextSlideBtn">➡️</button>
+    </div>
+
+    <button id="toEndBtn">Next 👉</button>
+</div>
+
+<!-- END -->
+<div id="endSection" class="screen hidden">
+    <h2 class="fadeText">Hope your day is beautiful 💕</h2>
+    <p class="fadeText">Stay happy always ✨</p>
+    <p class="fadeText">Stay blessed ❤️</p>
+    <h3 class="fadeText">Once Again....Happy Birthday bihu 🎂🥳</h3>
+
+</div>
+<div id="reviewScreen" class="screen hidden">
+    <div class="card">
+        <h1>Kia Apko ya Birthday Wishes psnd ai?😇</h1>
+
+        <button id="yesBtn">YES ❤️</button>
+        <button id="noBtn">NO 😜</button>
+
+        <p id="reviewResponse" class="hidden"></p>
+    </div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
